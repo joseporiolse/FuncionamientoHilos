@@ -1,0 +1,28 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Codigos\Ex1.1.cs" />
+    <Compile Remove="Codigos\Ex1.2.cs" />
+    <Compile Remove="Codigos\Program.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Page Include="Codigos\Program.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="Codigos\Ex1.2.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="Codigos\Ex1.1.cs" />
+  </ItemGroup>
+
+</Project>
