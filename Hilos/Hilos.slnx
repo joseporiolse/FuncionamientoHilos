@@ -1,3 +1,10 @@
 <Solution>
-  <Project Path="Hilos/Hilos.csproj" />
+  <Project Path="Caza de errores/Caza de errores.csproj" />
+  <Project Path="Condiciones de carrera/Condiciones de carrera.csproj" />
+  <Project Path="Cuenta bancaria/Cuenta bancaria.csproj" />
+  <Project Path="Estados de un hilo/Estados de un hilo.csproj" />
+  <Project Path="Hilos/Start_o_Run.csproj" />
+  <Project Path="Pares e impares/Pares e impares.csproj" />
+  <Project Path="Productor y consumidor/Productor y consumidor.csproj" />
+  <Project Path="Suma por tramos/Suma por tramos.csproj" />
 </Solution>

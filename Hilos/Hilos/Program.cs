@@ -1,1 +1,0 @@
-﻿Ej1_1.Ejecutar();
