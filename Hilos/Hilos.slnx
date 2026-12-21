@@ -7,4 +7,5 @@
   <Project Path="Pares e impares/Pares e impares.csproj" />
   <Project Path="Productor y consumidor/Productor y consumidor.csproj" />
   <Project Path="Suma por tramos/Suma por tramos.csproj" />
+  <Project Path="Transacciones bancarias/Transacciones bancarias.csproj" Id="be7705ce-5bdd-4eb8-ad1b-fb1d64af7516" />
 </Solution>

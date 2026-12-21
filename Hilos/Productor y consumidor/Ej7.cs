@@ -36,7 +36,7 @@ class Cola
             int x = datos[sigSal];
             sigSal = (sigSal + 1) % datos.Length;
             ocupados--;
-            Monitor.PulseAll(cerrojo);
+            //Monitor.PulseAll(cerrojo);
             return x;
         }
     }
