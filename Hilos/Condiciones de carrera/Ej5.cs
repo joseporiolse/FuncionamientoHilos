@@ -7,7 +7,7 @@ class Contador
 
     public void Incrementar()
     {
-        Valor++;
+        Interlocked.Increment(ref Valor);
     }
 }
 
@@ -29,9 +29,10 @@ class Ej5
             });
             t[i].Start();
         }
+
         foreach (Thread h in t)
             h.Join();
 
-        Console.WriteLine($"Esperado: {HILOS * VUELTAS}  Obtenido: {c.Valor}");
+        Console.WriteLine($"Esperado: {HILOS * VUELTAS} Obtenido: {c.Valor}");
     }
 }
